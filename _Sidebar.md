@@ -1,1 +1,1 @@
-WIKI
+Welcome to my wiki~
