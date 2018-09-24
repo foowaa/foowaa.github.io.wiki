@@ -32,7 +32,7 @@ save-session=/Users/cltian/.aria2/aria2.session
 ## RPC相关设置 ##
 
 # 启用RPC, 默认:false
-enable-rpc=true
+enable-rpc=false
 # 允许所有来源, 默认:false
 rpc-allow-origin-all=true
 # 允许非外部访问, 默认:false
@@ -78,3 +78,5 @@ bt-save-metadata=true
 其中`dir`, `input-file`, `save-session`请替换自己的路径。
 
 * 在命令行中使用`aria2c {下载链接}/'{种子}'/{磁力链接}`即可下载到`dir`中
+
+* 如果要使用RPC功能（web 控制台），将`enable-rpc`设置为`true`，在命令行输入`aria2c`，之后打开[link1](http://aria2c.com/)或[link2](https://ziahamza.github.io/webui-aria2/)，设置主机为`localhost`，端口默认为`6800`，即可在浏览器使用aria2
