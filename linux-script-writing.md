@@ -4,13 +4,18 @@
 
 如下是一个Python Shell Script示例（假设文件名叫test.py）：
 
+```python
 #!/opt/anaconda3/bin/python
 if __name__=="__main__":
   print("hello world")
-
+```
 执行：
-/opt/anaconda3/bin/python test.py
+
+`/opt/anaconda3/bin/python test.py`
+
 或者：
 
+```shell
 chmod +x test.py
 ./test.py
+```
