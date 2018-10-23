@@ -12,3 +12,9 @@ conda install --name [虚拟环境名] pip ipython
 #如果虚拟环境安装了pip，则可以使用pip安装包，但是如果conda有此包，还是优先conda
 conda remove --name [虚拟环境名] --all #删除虚拟环境
 ```
+
+`pypi`的镜像设置：
+
+[Pypi设置](https://mirrors.tuna.tsinghua.edu.cn/help/pypi/)
+
+[conda设置](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/)
